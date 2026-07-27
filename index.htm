@@ -30,9 +30,9 @@
       <div class="flex justify-between items-start">
         <div>
           <h1 class="title-font text-5xl font-semibold tracking-tight">Lucas Paes Januzi</h1>
-          <p class="text-2xl text-zinc-600 mt-1">Líder Técnico • Engenheiro de Software Full-Stack</p>
+          <p class="text-2xl text-zinc-600 mt-1">Tech Lead • Arquiteto de Software</p>
           <div class="flex gap-2 mt-3 text-sm">
-            <span class="bg-zinc-100 text-zinc-700 px-3 py-1 rounded-full font-medium">JS • C# • TypeScript • React • .NET • Node.js</span>
+            <span class="bg-zinc-100 text-zinc-700 px-3 py-1 rounded-full font-medium">React • TypeScript • .NET • C# • Node.js • AWS • Azure</span>
           </div>
         </div>
         <div class="text-right text-sm">
@@ -47,14 +47,13 @@
     <div class="mb-10">
       <h2 class="section-title text-xl font-semibold mb-4">Sobre Mim</h2>
       <p class="text-zinc-600 text-[15.2px] leading-relaxed">
-        Engenheiro de Software e <strong>Tech Lead</strong> apaixonado por transformar desafios complexos em soluções ágeis, escaláveis e centradas no usuário.
-        Formado em Ciência da Computação pelo COTEMIG e especialista Full-Stack pela Trybe.
+        Metade do que eu construo existe porque o sistema do outro lado não tem API. Trabalho com <strong>integração na saúde</strong>: de um lado, uma clínica pedindo autorização de exame; do outro, o portal de uma operadora que só fala HTML, TISS por SOAP, token de cartão magnético, biometria de paciente. Quando essa ponte cai não é um gráfico que fica vermelho, é uma pessoa na recepção ouvindo que o exame dela não foi autorizado.
       </p>
       <p class="text-zinc-600 text-[15.2px] leading-relaxed mt-4">
-        Nos últimos anos liderei o desenvolvimento de <strong>SDKs de biometria facial e fingertip</strong>, microserviços com IA para interpretação de pedidos médicos e automações avançadas por engenharia reversa — reduzindo drasticamente tempo de execução e gerando ganhos financeiros expressivos.
+        Isso definiu como eu trabalho. Não construo integração elegante, construo integração que sobrevive ao portal trocar de layout numa sexta à noite.
       </p>
       <p class="text-zinc-600 text-[15.2px] leading-relaxed mt-4">
-        <strong>Especialista em web crawlers e automações de rotina.</strong> Atuo de ponta a ponta (frontend, backend e arquitetura) com foco em performance, experiência do usuário e liderança técnica.
+        Hoje sou <strong>Tech Lead e arquiteto do produto</strong>, e o escopo é a linha inteira: sento com o cliente e decido na hora o que é viável, escrevo o requisito e a análise técnica, construo, reviso o que o time entrega e assino o deploy em produção. Também conduzo o time.
       </p>
     </div>
 
@@ -65,29 +64,56 @@
       <div class="mb-8">
         <div class="flex justify-between">
           <div>
-            <p class="font-semibold">Líder Técnico (Frontend) & Desenvolvedor Full-Stack</p>
-            <p class="text-teal-600">IconCode • Brasil</p>
+            <p class="font-semibold">Tech Lead &amp; Arquiteto de Software</p>
+            <p class="text-teal-600">IconCode • Remoto</p>
           </div>
-          <p class="text-zinc-500 text-sm">Ago/2022 – Presente • 3 anos e 9 meses</p>
+          <p class="text-zinc-500 text-sm">Abr/2026 – Presente</p>
         </div>
         <ul class="list-disc ml-5 mt-3 text-zinc-600 text-[15px] space-y-2">
-          <li>Liderei o ciclo completo do frontend (UI/UX, componentes, testes, deploy e performance) com React.js, Next.js, AngularJS e TypeScript.</li>
-          <li>Idealizei e desenvolvi SDKs de biometria facial e fingertip para identificação de pacientes.</li>
-          <li>Arquiteturei microserviços inteligentes com IA para leitura e estruturação de pedidos médicos.</li>
-          <li>Criei automações avançadas por engenharia reversa, reduzindo drasticamente tempo de execução e aumentando a produtividade dos clientes.</li>
-          <li>Mentoria de equipe, code review e decisões arquiteturais estratégicas.</li>
+          <li>Arquitetura do produto, uma plataforma de integração entre prestadores de saúde e operadoras: REST, SOAP/TISS, autenticação por token de cartão magnético e biometria de paciente.</li>
+          <li>Levantamento de requisito direto com o cliente, com peso de decisão técnica na reunião, e entrega do card já com a análise técnica pronta.</li>
+          <li>Revisor de código de todas as frentes: front em React, serviços em .NET e Node.js, crawlers de portais de operadora e a infra de deploy. Padrão de revisão documentado.</li>
+          <li>SDKs de biometria facial e digital embarcados em portais de parceiros, via iframe com CSP estrita.</li>
+          <li>Extensão de navegador publicada na Chrome Web Store, incluindo aprovação na revisão de política de propósito único e de privacidade.</li>
+          <li>IA em produto: microserviços que leem pedido médico e devolvem dado estruturado, pronto pra consumo.</li>
+          <li>SSO corporativo com Microsoft Entra ID e notificação a paciente por WhatsApp Cloud API, com template aprovado na Meta.</li>
+          <li>Pipeline de release no Bitbucket com publicação em dev, homologação e produção; containers em AWS (ECS, ECR, EC2, CloudWatch) e Azure App Service.</li>
+          <li>Condução do time e mentoria técnica.</li>
+        </ul>
+      </div>
+
+      <div class="mb-8">
+        <div class="flex justify-between">
+          <div>
+            <p class="font-semibold">Desenvolvedor Frontend e de Crawlers</p>
+            <p class="text-teal-600">IconCode • Remoto</p>
+          </div>
+          <p class="text-zinc-500 text-sm">Ago/2022 – Abr/2026</p>
+        </div>
+        <ul class="list-disc ml-5 mt-3 text-zinc-600 text-[15px] space-y-2">
+          <li>Ciclo completo do front em React: colaboração no UI/UX, componentes reutilizáveis, testes, deploy e performance. Manutenção de base legada em AngularJS.</li>
+          <li>Crawlers de portais de operadora em Node.js, cada um com sua própria regra de autenticação e layout. Automação por engenharia reversa de rotina manual de cliente, cortando horas de trabalho para minutos.</li>
+          <li>Assumi a liderança técnica do frontend: qualidade do código, revisão das entregas do time e decisões de arquitetura da camada.</li>
         </ul>
       </div>
 
       <div class="text-zinc-500 text-sm mb-8">
         <strong>Estagiário Jurídico</strong> • Inocêncio de Paula - Administradora Judicial • 2019 – 2021<br>
-        Desenvolvi forte capacidade analítica e de resolução de problemas complexos (aplicada hoje em código e comunicação com stakeholders).
+        Recuperações judiciais e falências. Forte capacidade analítica e de comunicação com stakeholders, aplicada hoje em requisito e code review.
       </div>
 
       <div class="text-zinc-500 text-sm">
         <strong>Suporte de TI</strong> • BHS, Samp e Promed • 2017 – 2018<br>
-        Base sólida em resolução de problemas sob pressão e foco no cliente.
+        Base sólida em resolução de problemas sob pressão e em ouvir o cliente antes de escrever código.
       </div>
+    </div>
+
+    <!-- PROJETO PRÓPRIO -->
+    <div class="mb-10">
+      <h2 class="section-title text-xl font-semibold mb-4">Projeto Próprio</h2>
+      <p class="text-zinc-600 text-[15px]">
+        <strong>Partiu</strong> — produto de comparação de cotações de seguro, construído de ponta a ponta: site institucional em React 19 + Vite + Tailwind, API de multi-cotação com crawlers das seguradoras parceiras, e cockpit operacional de health, estatísticas e ações.
+      </p>
     </div>
 
     <!-- FORMAÇÃO -->
@@ -99,12 +125,12 @@
           <p class="text-teal-600">Trybe • 2022 – 2023</p>
         </div>
         <div>
-          <p class="font-semibold">Bacharelado em Direito</p>
-          <p class="text-zinc-500">Faculdades Milton Campos • 2018 – 2021</p>
-        </div>
-        <div>
           <p class="font-semibold">Técnico em Computação</p>
           <p class="text-zinc-500">COTEMIG • 2015 – 2017</p>
+        </div>
+        <div>
+          <p class="font-semibold">Direito <span class="font-normal text-zinc-400">(não concluído)</span></p>
+          <p class="text-zinc-500">Faculdades Milton Campos • 2018 – 2021 • 4 anos cursados, matrícula trancada</p>
         </div>
       </div>
     </div>
@@ -113,17 +139,20 @@
     <div>
       <h2 class="section-title text-xl font-semibold mb-4">Habilidades Técnicas</h2>
       <div class="grid grid-cols-3 gap-3 text-sm">
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">React.js • Next.js</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">TypeScript • JavaScript</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">C# • .NET 6/7</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Node.js • AngularJS</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">SQL • PostgreSQL</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Azure • Git • CI/CD</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Web Crawlers & Automations</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Microserviços com IA</div>
-        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Engenharia Reversa</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">React • TypeScript</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">.NET • C# • ASP.NET Core</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Node.js • Express • REST</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">MySQL • SQL Server • Oracle</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">AWS (ECS, ECR, EC2, CloudWatch)</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Azure (Entra ID, Blob, App Service)</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Docker • nginx • CI/CD</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">TISS • SOAP • SignalR</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Web crawlers • Engenharia reversa</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Arquitetura de software</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">Code review • Liderança técnica</div>
+        <div class="bg-zinc-100 px-4 py-3 rounded-2xl">IA aplicada a produto</div>
       </div>
-      <p class="text-xs text-zinc-400 mt-4">Liderança Técnica • Mentoria • Scrum • Kanban • SOLID • Testes Automatizados</p>
+      <p class="text-xs text-zinc-400 mt-4">Levantamento de requisitos • Mentoria • Scrum • Kanban • SOLID • Testes automatizados • Git • Bitbucket • Jira</p>
     </div>
 
   </div>
